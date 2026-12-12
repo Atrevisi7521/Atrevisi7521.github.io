@@ -295,5 +295,6 @@ const observer = new IntersectionObserver(entries => { entries.forEach(entry => 
 document.querySelectorAll('.content-block, .discussion-block, .reflection-block').forEach(el => observer.observe(el));
 document.querySelectorAll(".nav-dropdown").forEach(dropdown => { let timer; const menu = dropdown.querySelector(".nav-dropdown-menu"); dropdown.addEventListener("mouseenter", () => { clearTimeout(timer); menu.style.display = "block"; }); dropdown.addEventListener("mouseleave", () => { timer = setTimeout(() => { menu.style.display = "none"; }, 200); }); menu.addEventListener("mouseenter", () => { clearTimeout(timer); menu.style.display = "block"; }); menu.addEventListener("mouseleave", () => { timer = setTimeout(() => { menu.style.display = "none"; }, 200); }); });
 </script>
+<script>/* footer-year */document.querySelectorAll(".footer-copy").forEach(function(el){el.innerHTML=el.innerHTML.replace(/20\d{2}/,new Date().getFullYear());});</script>
 </body>
 </html>

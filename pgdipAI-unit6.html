@@ -476,5 +476,6 @@ document.querySelectorAll(".nav-dropdown").forEach(dropdown => {
   menu.addEventListener("mouseleave", () => { timer = setTimeout(() => { menu.style.display = "none"; }, 200); });
 });
 </script>
+<script>/* footer-year */document.querySelectorAll(".footer-copy").forEach(function(el){el.innerHTML=el.innerHTML.replace(/20\d{2}/,new Date().getFullYear());});</script>
 </body>
 </html>
